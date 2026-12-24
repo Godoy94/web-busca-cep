@@ -1,8 +1,10 @@
 # Busca CEP 📮
 
-[![CI](https://github.com/Godoy94/busca-cep/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/busca-cep/actions/workflows/ci.yml)
+[![CI](https://github.com/Godoy94/web-busca-cep/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/web-busca-cep/actions/workflows/ci.yml)
 
 Consulta de endereços por CEP feita **duas vezes**, uma em **Angular** e outra em **React**, com as mesmas funcionalidades e o mesmo visual. A ideia é mostrar, lado a lado, como resolvo o mesmo problema nos dois frameworks.
+
+![Busca CEP exibindo o resultado do CEP 01001-000 (Praça da Sé, São Paulo/SP)](docs/screenshot.png)
 
 ## O que o app faz
 
@@ -25,12 +27,12 @@ Consulta de endereços por CEP feita **duas vezes**, uma em **Angular** e outra 
 
 | Pasta | Stack |
 | --- | --- |
-| [`angular/`](angular) | Angular 22 (standalone components, signals, `input()`/`output()`, zoneless), HttpClient, RxJS, Tailwind CSS 4, testes com Vitest e `HttpTestingController` |
-| [`react/`](react) | React 19, Vite, TypeScript, Tailwind CSS 4, `fetch` tipado, hook próprio para o histórico, testes com Vitest e React Testing Library, lint com oxlint |
+| [`angular/`](angular) | Angular 22.3 (standalone components, signals, `input()`/`output()`, zoneless), HttpClient, RxJS, Tailwind CSS 4, testes com Vitest e `HttpTestingController` |
+| [`react/`](react) | React 19.3, Vite, TypeScript, Tailwind CSS 4, `fetch` tipado, hook próprio para o histórico, testes com Vitest e React Testing Library, lint com oxlint |
 
 ## Como rodar
 
-Pré-requisito: [Node.js](https://nodejs.org/) 22.22+ ou 24.15+ (o CI usa a versão 24).
+Pré-requisito: [Node.js](https://nodejs.org/) 22.22+ (o CI roda no Node 22).
 
 ### Angular
 
@@ -38,6 +40,7 @@ Pré-requisito: [Node.js](https://nodejs.org/) 22.22+ ou 24.15+ (o CI usa a vers
 cd angular
 npm install
 npm start          # abre em http://localhost:4200
+npm run lint       # roda o lint com oxlint
 npm run test:ci    # roda os testes uma vez
 npm run build      # gera a versão de produção
 ```
@@ -56,7 +59,7 @@ npm run build
 ## Estrutura do projeto
 
 ```
-busca-cep/
+web-busca-cep/
 ├── angular/
 │   └── src/app/
 │       ├── app.ts / app.html          # tela principal com as abas e os estados
